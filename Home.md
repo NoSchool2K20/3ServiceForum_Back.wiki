@@ -6,6 +6,9 @@ Welcome to the 3ServiceForum_Back wiki!
 
 ### Gestion de projet
 (pilotage, gestion des risques, ...)
+Participation aux réunions hebdomadaires pour parler de l'avancement du projet, des différents points bloquants et des besoins potentielles.
+ 
+
 
 ### Réalisation logicielle
 (typage, tests unitaires, tests de propriété, sketchbook, ...)

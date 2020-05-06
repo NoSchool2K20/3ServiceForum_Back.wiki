@@ -13,6 +13,8 @@ Welcome to the 3ServiceForum_Back wiki!
 (typage, tests unitaires, tests de propriété, sketchbook, ...)
 
 ### Intégration
+[Lien vers la partie Intégration](https://github.com/NoSchool2K20/3ServiceForum_Back/wiki/Int%C3%A9gration)
+
 (tests d'intégration, documentations d'API, documentation d'intégration de composants, ...)
 
 ### Exploitation

@@ -15,5 +15,8 @@ De ce fait, dans le dossier nous avons ainsi plusieurs parties distinctes :
 
 Pour développer cette application, nous avons créer plusieurs types et modules afin de couvrir tous nos besoins.
 
-1. Concernant les messages nous avons créer trois types différents en fonction du moment à laquelle est utilisé le type. * * Le premier sert lorsque le front créer un message. En effet il ne renseigne que quelques champs sur tous ceux qui sont stockés dans la base de données. 
+1. Concernant les messages nous avons créer trois types différents en fonction de l'état du message. 
+* Le premier sert lorsque le front créer un message. Puisqu'il n'y a que quelques champs de renseignés sur tous ceux qui sont stockés dans la base de données. 
+* Le second sert lors de la récupération des messages dans la base de données puisqu'il y a tous les champs dont le front à besoin. 
+* A cause de la complexité de la requête SQL, nous avons dû la faire manuellement. Cependant, cela implique que son résultat ne soit pas automatiquement traiter par la dépendance Knex. Afin de pouvoir récupérer les différents messages contenus dans la réponse, nous avons dû créer un troisième type de message. Ce dernier permet de parser la réponse SQL et d'extraire la liste des messages qui seront ensuite transformés dans le format qui sera envoyé au front grâce au type précédant.
 

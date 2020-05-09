@@ -13,5 +13,7 @@ De ce fait, dans le dossier nous avons ainsi plusieurs parties distinctes :
 
 ## Typage
 
+Pour développer cette application, nous avons créer plusieurs types et modules afin de couvrir tous nos besoins.
 
+1. Concernant les messages nous avons créer trois types différents en fonction du moment à laquelle est utilisé le type. * * Le premier sert lorsque le front créer un message. En effet il ne renseigne que quelques champs sur tous ceux qui sont stockés dans la base de données. 
 

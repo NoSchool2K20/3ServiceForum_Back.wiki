@@ -9,5 +9,3 @@ Il y est indiqué ce qu'il faut fournir en entrée de chaque route et sous quel 
 
 Afin de s'assurer du bon fonctionnement des routes misent à disposition sur notre API, nous avons mis en place des tests d'intégrations via une collection Postman. 
 Ces tests sont exécutés lors de push sur le dépôt Git. Dans l'idéal, il aurait fallut avoir deux serveurs afin de pouvoir faire exécuter les tests sur le serveur de pré-prod avant de déployer la nouvelle version sur le serveur de production mais à cause de raison économique, nous n'avons pas pu. 
-
-(tests d'intégration, documentations d'API, documentation d'intégration de composants, ...)

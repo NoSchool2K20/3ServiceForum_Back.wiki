@@ -1,11 +1,6 @@
-Welcome to the 3ServiceForum_Back wiki!
-
-
-Dans le cadre du développement de la plateforme de formation de la société Not Only a School, notre groupe a été chargé de la partie forum. Celle-ci se compose de deux parties. La première est celle visible par l'utilisateur, appelé 'front'. La seconde est utilisée par la première pour traiter les données utilisées, appelé 'back'. Dans le bilan qui suit, nous allons nous intéresser plus particulièrement à la partie 'back'.
-
 ## Bilan Projet
 
-
+Dans le cadre du développement de la plateforme de formation de la société Not Only a School, notre groupe a été chargé de la partie forum. Celle-ci se compose de deux parties. La première est celle visible par l'utilisateur, appelé 'front'. La seconde est utilisée par la première pour traiter les données utilisées, appelé 'back'. Dans le bilan qui suit, nous allons nous intéresser plus particulièrement à la partie 'back'.
 
 ## Qualité du projet
 
